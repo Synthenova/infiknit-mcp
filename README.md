@@ -1,5 +1,7 @@
 # Infiknit for agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-synthenova-infiknit-mcp-c187e2b4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-synthenova-infiknit-mcp-c187e2b4)
+
 Give Claude Code, Codex, Cursor, Grok Build, and other local agents Infiknit: generate images and videos into a project, or build connected canvas workflows while you watch.
 
 Infiknit is a desktop app. This plugin connects to the copy running on **this computer**. Cloud agents cannot reach it.
